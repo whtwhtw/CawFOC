@@ -1,0 +1,34 @@
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+.idea/
+.vscode/
+#.qoder/
+
+# Generated files
+*.o
+*.d
+#*.elf
+#*.hex
+#*.bin
+
+# STM32 specific
+#*.ioc
+#*.mxproject
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Debug files
+#*.map
+*.lst
